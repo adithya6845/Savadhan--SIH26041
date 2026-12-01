@@ -3,14 +3,28 @@ node_modules/
 .pnp
 .pnp.js
 
-# Production
+# Production and generated output
 dist/
 build/
+.vite/
 
-# Environment variables — NEVER commit these
+# Local environment and secrets — never commit these
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
+
+# Android local configuration, keys, and generated build output
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+.gradle/
+android/**/build/
+android/app/google-services.json
 
 # OS
 .DS_Store
@@ -25,7 +39,7 @@ Thumbs.db
 *.log
 npm-debug.log*
 
-# Large video recordings & scratch binaries
+# Large video recordings and scratch binaries
 *.mov
 *.mp4
 !public/suraksha_ar_final_demo.mp4
@@ -33,7 +47,3 @@ npm-debug.log*
 bin/
 scratch/
 assemble_demo.py
-.vite/
-*.apk
-
-
